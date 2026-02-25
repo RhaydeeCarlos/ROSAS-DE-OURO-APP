@@ -1,0 +1,233 @@
+/* --- Reset e Configurações Gerais --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(Carena-Regular.otf);
+}
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+body {
+    background-image: url('img/flores2.png');
+    background-attachment: fixed;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    font-family: sans-serif;
+    padding-bottom: 100px;
+    background-color: #fafafa;
+}
+
+/* --- Cabeçalho --- */
+.cabecalho-principal {
+    background-image: url('./img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 150px; /* Ajustado para melhor harmonia */
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+    margin-left: 20px; 
+}
+
+/* --- Container do Feed --- */
+.feed-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 10px; /* Margem interna para mobile */
+}
+
+/* --- Avatares --- */
+.user-avatar-small, 
+.user-avatar-tiny {
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #efefef;
+    border: 1px solid rgba(34, 127, 177, 0.1);
+    flex-shrink: 0;
+}
+
+.user-avatar-small {
+    width: 45px;
+    height: 45px;
+}
+
+.user-avatar-tiny {
+    width: 28px;
+    height: 28px;
+}
+
+.user-avatar-small img, 
+.user-avatar-tiny img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* --- Criação de Post --- */
+.create-post {
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.post-input-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    border: none;
+    resize: none;
+    font-size: 16px;
+    outline: none;
+    padding-top: 10px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #efefef;
+    padding-top: 12px;
+}
+
+.btn-action {
+    background: none;
+    border: none;
+    color: #0095f6;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-publish {
+    background-color: #e479c4;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* --- Card de Postagem --- */
+.post-card {
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    gap: 10px;
+}
+
+.username {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Ajuste Harmônico da Imagem do Post */
+.post-image-placeholder {
+    width: 100%;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+}
+
+.post-image-placeholder img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.post-image-placeholder .icon {
+    font-size: 48px;
+    opacity: 0.3;
+}
+
+/* --- Rodapé e Comentários --- */
+/* --- Rodapé e Comentários --- */
+.rodape {
+    background-color: #78B7E5;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 40px;
+}
+
+.icones-sociais img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+}
+
+.icones-sociais img:hover {
+    transform: scale(1.2);
+}
+
+/* Ajuste específico para telas muito pequenas */
+@media (max-width: 380px) {
+    .hashtags {
+        font-size: 13px;     /* Reduz levemente para não quebrar muitas linhas */
+    }
+    
+    .comment-text {
+        font-size: 12px;     /* Garante que o comentário caiba na tela */
+    }
+}

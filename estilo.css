@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+
+    /* user-select:none; */
+
+}
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(Carena-Regular.otf);
+}
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+body {
+  background-color: white;
+  font-size: 16px;
+}
+
+body::selection {
+    background-color:#78B7E5;
+    color: rgb(93, 194, 241);
+}
+
+.logo {
+  display: grid;
+  place-items: center;     /* Centraliza nos dois eixos de uma vez */
+  height: 40vh;
+  padding: 20px;
+}
+body {
+  /* Substitua pelo caminho da sua imagem */
+  background-image: url('./img/casal.webp');
+
+  /* Garante que o fundo não vai repetir */
+  background-repeat: no-repeat;
+
+  /* Fixa o fundo para que ele não role com o conteúdo (opcional) */
+  background-attachment: fixed;
+
+  /* Centraliza a imagem horizontal e verticalmente */
+  background-position: center;
+
+  /* A MÁGICA: Faz a imagem cobrir todo o espaço disponível sem distorcer */
+  background-size: cover;
+  background-color: transparent;
+
+  /* Garante que o body tenha pelo menos a altura da tela */
+  min-height: 100vh;
+  margin: 0;
+
+}
+
+.contact {
+    padding: 1rem 5%;
+    background-color: var(--light-bg);
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #0b042f;
+    font-family: 'carena'; /* O nome que você quiser dar */
+  src: url('fonts/carena') format('woff2'); /* Formato mais leve */
+}
+.contact p {
+    font-size: 0.9rem;
+    font-family: carena;
+    color: #ffffff;
+}
+@font-face {
+  font-family: 'carena'; /* O nome que você quiser dar */
+  src: url('font/Carena-Regular.otf') format('woff2'); /* Formato mais leve */
+  font-weight: normal;
+  font-style: normal;
+}
+
+.contact {
+  width: 100%;
+  height: 100%;
+  padding: 0 50px;
+  /* Camada 1: O Gradiente (com transparência) */
+  /* Camada 2: A Imagem */
+  background: linear-gradient(to top, #e8198be2 0%, #c7eafdc4 100%);
+  min-height: 100vh;
+  margin: 0;
+    
+
+  background-size: cover;
+  background-position: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+    gap: 1rem;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border: 5px solid var(--light-bg);
+    border-radius: 5px;
+    font-size: 0.8rem;
+    transition: var(--transition);
+    resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #ffffff;
+    box-shadow: #F181B2;
+}
+
+.submit-button {
+    background-color: #78B7E5;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.505);
+}
+
+.submit-button:hover {
+    background-color: #F181B2;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px color(#78B7E5);
+}
+
+.rosasdeouro {
+    width: 200px;
+    height: auto;
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px; 
+}
+
+
+
+
+/*mobile*/
+    @media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+    }
+
+
+

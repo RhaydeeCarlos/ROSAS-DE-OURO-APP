@@ -1,0 +1,226 @@
+:root {
+    --pink: #e08bb3;
+    --dark-pink: #d16b9a;
+    --gray-text: #4a4a4a;
+    --light-gray: #f9f9f9;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(Carena-Regular.otf);
+}
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url('img/flores2.png');
+    background-attachment: fixed;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    font-family: sans-serif;
+    padding-bottom: 100px;
+    
+    background-color: transparent;
+}
+
+/* --- Cabeçalho --- */
+.cabecalho-principal {
+    background-image: url('./img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 150px; /* Ajustado para melhor harmonia */
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+    margin-left: 20px; 
+}
+
+
+
+.container {
+    max-width: 600px;
+    
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Banner Section */
+.banner-wrapper {
+    position: relative;
+    color: white;
+}
+
+.main-banner {
+    width: 100%;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    bottom: 10%;
+    left: 20px;
+}
+
+.banner-overlay h1 {
+    font-size: 3rem;
+    margin: 0;
+    line-height: 0.9;
+    font-family: 'Times New Roman', serif; /* Para simular a fonte elegante */
+}
+
+/* Content Section */
+.content {
+    padding: 30px 20px;
+}
+.content p {
+    margin-bottom: 20px; /* Ajuste o valor conforme desejar */
+}
+
+.content h2 {
+    margin-top: 30px;    /* Espaço antes do título */
+    margin-bottom: 15px; /* Espaço depois do título */
+}
+
+.subtitle {
+    color: var(--pink);
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.description, .info {
+    color: var(--gray-text);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.btn-buy {
+    display: inline-block;
+    background-color: var(--pink);
+    color: white;
+    text-decoration: none;
+    padding: 12px 40px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: lowercase;
+    transition: background 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: var(--dark-pink);
+}
+
+/* Related Events */
+.related-events {
+    padding: 10px;
+    border-top: 1px solid ;
+}
+
+.related-events h2 {
+    color: var(--pink);
+    font-size: 0.85rem;
+    
+    
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.event-item img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.event-item p {
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-top: 8px;
+    color: #333;
+}
+
+
+
+
+.rodape {
+    background-color: #78B7E5;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 40px;
+}
+
+.icones-sociais img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+}
+
+.icones-sociais img:hover {
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+/*mobile*/
+    @media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+    }

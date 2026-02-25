@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(Carena-Regular.otf);
+}
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+body {
+    background-image: url('img/flores2.png');
+    background-attachment: fixed;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    font-family: sans-serif;
+    padding-bottom: 100px; /* Espaço para o rodapé fixo não cobrir o conteúdo */
+}
+
+.cabecalho-principal {
+    background-image: url('./img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 180px;  
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-left: 20px; 
+}
+
+/* Centralização do Conteúdo Principal */
+.conteudo-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza tudo dentro desta tag */
+    width: 100%;
+}
+
+.calendar {
+    width: 350px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    margin: 0 auto 20px auto; /* Centralização horizontal e margem inferior */
+}
+
+.calendar-header {
+    margin-bottom: 10px;
+    color: #78B7E5;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.day-name {
+    font-weight: bold;
+    color: #EF81B1;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+}
+
+.day {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.day:hover:not(.empty) {
+    background: #EF81B1;
+    color: #fff;
+}
+
+.today {
+    background: #4a7aad; /* Cor de destaque para os dias de evento */
+    color: white;
+    font-weight: bold;
+}
+
+/* Lista de Eventos Centralizada */
+.eventos {
+    display: flex;
+    align-items: center;
+    width: 350px; /* Mesma largura do calendário para harmonia visual */
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.ensaioquadra img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+.texto1 h2 {
+    font-size: 0.9rem;
+    color: #6DBCFD;
+    margin-bottom: 5px;
+}
+
+.texto1 p {
+    font-size: 0.75rem;
+    color: #666;
+    line-height: 1.3;
+}
+
+/* Rodapé Fixo */
+.rodape {
+    background-color: #78B7E5;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 40px;
+}
+
+.icones-sociais img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+}
+
+.icones-sociais img:hover {
+    transform: scale(1.2);
+}

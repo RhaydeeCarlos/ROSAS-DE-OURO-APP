@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Rhaydee Carlos</title>
+    <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+    <header class="cabecalho-principal">
+        <div class="container">
+            <img src="./img/logorosasmenor.png" alt="Logotipo da Empresa" class="logo">
+        </div>
+    </header>
+
+    <div class="profile-container">
+        <header class="profile-header">
+            <div class="profile-pic-main">
+                <img src="./img/foto8.png" alt="Foto de Perfil">
+            </div>
+            
+            <h1 class="username">@_rhaydeecarlos</h1>
+            
+            <p class="bio">
+                Nasci praticamente na escola, passei por vários setores, que foi entre da ala das crianças, 
+                muitos anos na bateria, chefe de ala e atualmente me consolidei como destaque personagem da escola.
+                "de alma azul, com ascendente em rosa"
+            </p>
+            
+            <div class="actions">
+                <a href="https://www.instagram.com/_rhaydeecarlos" target="_blank" class="btn">SEGUIR</a>
+                <a href="mensagem.html" class="btn">MENSAGEM</a>
+            </div>
+        </header>
+
+        <hr class="divider">
+
+        <div class="photo-grid" id="gallery">
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/desfile01.jpeg" alt="Foto 1"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto4.png" alt="Foto 2"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto1.png" alt="Foto 3"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto6.png" alt="Foto 4"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto7.png" alt="Foto 5"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto5.png" alt="Foto 6"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto10.png" alt="Foto 7"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto12.png" alt="Foto 8"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="img/foto13.png" alt="Foto 9"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto9.png" alt="Foto 10"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto11.png" alt="Foto 11"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto15.png" alt="Foto 12"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto17.png" alt="Foto 13"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="./img/foto18.png" alt="Foto 14"></div>
+            <div class="photo-item" onclick="abrirFoto(this)"><img src="img/foto19.png" alt="Foto 15"></div>
+        </div>
+    </div>
+
+    <div id="modal-galeria" class="modal" onclick="fecharFoto()">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <img id="img-ampliada" src="" alt="Foto Ampliada">
+        </div>
+    </div>
+
+    <script>
+        function abrirFoto(elemento) {
+            const modal = document.getElementById('modal-galeria');
+            const imgAmpliada = document.getElementById('img-ampliada');
+            const srcOriginal = elemento.querySelector('img').src;
+
+            imgAmpliada.src = srcOriginal;
+            modal.style.display = "flex";
+        }
+
+        function fecharFoto() {
+            const modal = document.getElementById('modal-galeria');
+            modal.style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal-galeria');
+            if (event.target == modal) {
+                fecharFoto();
+            }
+        }
+    </script>
+
+    <footer class="rodape">
+    <div class="container-footer">
+        <div class="icones-sociais">
+            <a href="HOME.html"> <img src="img/home.png" alt=""></a>
+            
+            <a href="agenda.html"><img src="./img/calendario-icone.png" alt="calendario"></a>
+
+            <a href="redesocial.html"><img src="./img/home-icone.png" alt="home"></a>
+            
+            <a href="perfil.html" target="_blank">
+                <img src="./img/perfil-icone.png" alt="perfil">
+            </a>
+            
+            <a href="contato.html" target="_blank">
+                <img src="./img/contato-icone.png" alt="contato">
+            </a>
+            <a href="index.html" target="_blank">
+                <img src="./img/sair.png" alt="sair">
+            </a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
+    

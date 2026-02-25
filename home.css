@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(Carena-Regular.otf);
+}
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+.menu-card a {
+    padding-left: 30px;
+    padding-bottom: 30px;
+}
+
+video {
+  max-width: 100%;    
+  height: auto;       
+  border-radius: 15px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url('img/flores2.png');
+    background-attachment: fixed;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    font-family: sans-serif;
+    padding-bottom: 100px; 
+}
+
+.cabecalho-principal {
+    background-image: url('./img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 180px;  
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-left: 20px; 
+}
+
+/* Garante que o container alinhe os itens nas extremidades */
+.container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    width: 100%;                   
+    padding: 0 20px;               
+}
+
+.btn-sair {
+    background-color: #e8b8c8;;    
+    color: white;                  
+    border: 1px solid #ccc;       
+    padding: 3px 10px;            
+    border-radius: 4px;          
+    cursor: pointer;              
+    font-size: 14px;              
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-sair:hover {
+    background-color: #f0f0f0;    
+}
+
+
+
+
+
+
+
+
+
+.app-container {
+    width: 100%;
+    max-width: 600px; 
+    padding: 10px;
+}
+
+/* --- CARDS COM DEGRADÊ --- */
+.menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.menu-card {
+    position: relative;
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    display: flex;
+    align-items: flex-end;
+    padding: 2px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.3s;
+}
+
+/* Camada de degradê da foto */
+.overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to top, rgba(1, 25, 61, 0.836) 0%, rgba(0,0,0,0) 60%);
+    transition: background 0.3s;
+}
+
+.card-title {
+     font-family: 'carena'; 
+  src: url('fonts/carena') format('woff2');
+     height: 45px;
+    position: relative;
+    color: white;
+    font-weight: bold;
+    font-size: 1.4rem;
+    z-index: 2;
+}
+
+/* EFEITOS DE INTERAÇÃO */
+.menu-card:hover .overlay {
+    background: linear-gradient(to top, rgb(204, 66, 158) 0%, rgba(0,0,0,0.2) 100%);
+}
+
+.menu-card:active {
+    transform: scale(0.98);
+    filter: brightness(1.2); 
+}
+
+/* --- SEÇÃO CARNAVAL 2026 --- */
+.highlight-section {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.section-title {
+    color: #6eb5ff;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 200px;
+    background-color: #333;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('thumb_video.jpg');
+    background-size: cover;
+}
+
+.play-button {
+    width: 50px;
+    height: 50px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
+
+/* --- RODAPÉ DE DOWNLOADS --- */
+.info-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.info-text {
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.download-pill {
+    background-color: #ef94b2; 
+    border-radius: 50px;
+    display: inline-flex;
+    padding: 15px 40px;
+    gap: 20px;
+    box-shadow: 0 4px 80px rgba(0,0,0,0.1);
+}
+
+.pill-item {
+    text-decoration: none;
+    color: #fffcfc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: color 0.3s;
+}
+
+.pill-item .icon { font-size: 20px; }
+.pill-item .label { font-size: 9px; margin-top: 3px; }
+
+.pill-item:hover {
+    color: #fff; }
+
+.rodape {
+    background-color: #78B7E5;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 40px;
+}
+
+.icones-sociais img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+}
+
+.icones-sociais img:hover {
+    transform: scale(1.2);
+}
+
+
+
+/*mobile*/
+    @media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+    }

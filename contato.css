@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+
+    /* user-select:none; */
+
+}
+body {
+  margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(Carena-Regular.otf);
+}
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+.cabecalho-principal {
+  background-image: url('./img/fundo.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 180px;  
+  display: flex;
+  align-items: center; /* Centraliza o logo verticalmente */
+  color: white;
+  /* Garante que nada 'vaze' e crie margens falsas */
+  overflow: hidden; 
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  display: block;
+  /* Ajuste de margem para afastar da quina esquerda */
+  margin-left: 20px; 
+  /* Removi o padding exagerado que podia estar quebrando o layout */
+}
+
+/* IMPORTANTE: Adicione um espaçamento no topo do corpo da página */
+body {
+  padding-top: 0px;   /* Deve ser a mesma altura do seu cabeçalho */
+  top: 0;
+  left: 0;
+  margin: auto;
+
+   
+    background-image: url('img/flores2.png');
+    /* Fixa a imagem na tela */
+    background-attachment: fixed;
+    /* Alinha horizontalmente à DIREITA e verticalmente ao CENTRO */
+    background-position: right center;
+    /* Impede a repetição */
+    background-repeat: no-repeat;
+    /* Opções de dimensionamento (leia abaixo) */
+    background-size: contain; 
+}
+
+.endereco h2{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #78B7E5;
+}
+.endereco p{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #000000;
+}
+.endereco h3{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #78B7E5;
+}
+
+.social-menu {
+    display: flex;
+    gap: 12px; /* Espaço entre os quadrados */
+    justify-content: center; /* Centraliza o menu na página */
+}
+
+/* Estilo do quadrado azul (o link) */
+.social-link {
+    display: flex;
+    justify-content: center; /* Centraliza a imagem horizontalmente */
+    align-items: center;     /* Centraliza a imagem verticalmente */
+    width: 50px;             /* Tamanho do quadrado */
+    height: 50px;
+    background-color: #AEE2FF; 
+    border-radius: 15px;     /* Bordas arredondadas */
+    text-decoration: none;
+    overflow: hidden;        /* Garante que nada saia do quadrado */
+    transition: transform 0.2s ease;
+}
+
+/* Ajuste da Imagem dentro do quadrado */
+.social-link img {
+    width: 60%;      /* A imagem vai ocupar 60% do espaço do quadrado */
+    height: auto;    /* Mantém a proporção original */
+    object-fit: contain; /* Garante que a imagem caiba sem cortar */
+}
+
+/* Efeito de hover */
+.social-link:hover {
+    transform: scale(1.1);
+    background-color: #F181B2;
+}
+
+.map-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px; /* Adiciona um respiro nas laterais e no topo */
+    text-align: center;
+}
+
+.map-section iframe {
+    max-width: 100%; /* Garante que o mapa não quebre no celular */
+    border-radius: 15px; /* Opcional: deixa as bordas do mapa arredondadas */
+    margin-bottom: 20px; /* Espaço entre o mapa e o título 'Endereço' */
+}
+
+
+
+
+.rodape {
+    background-color: #78B7E5;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 40px;
+}
+
+.icones-sociais img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+}
+
+.icones-sociais img:hover {
+    transform: scale(1.2);
+}
+
+
+
+/*mobile*/
+    @media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+    }

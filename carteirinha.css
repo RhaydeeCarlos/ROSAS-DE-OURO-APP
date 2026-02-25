@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+h2{
+    font-family: myFont;
+
+}
+h2 .section-title{
+    font-size: 50px;
+}
+
+/* Remove o excesso de background do body que você tinha antes */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f0f0f0; /* Um fundo neutro caso a imagem não carregue */
+}
+
+/* Container para centralizar a carteirinha */
+.container-carteirinha {
+    flex: 1; /* Faz esse container ocupar todo o espaço entre o topo e o rodapé */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* A imagem em si */
+.imagem-full {
+    max-width: 100%;  /* Não deixa passar da largura da tela */
+    max-height: 70vh; /* Limita a altura para não bater no rodapé ou cabeçalho */
+    object-fit: contain; /* Mantém a proporção sem distorcer */
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.2); /* Sombra para dar profundidade */
+    border-radius: 15px;
+}
+
+.cabecalho-principal {
+    background-image: url('./img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 180px;  
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-left: 20px; 
+}
+
+/* IMPORTANTE: Adicione um espaçamento no topo do corpo da página */
+body {
+  padding-top: 0px;   /* Deve ser a mesma altura do seu cabeçalho */
+  top: 0;
+  left: 0;
+  margin: auto;
+
+   
+    background-image: url('img/Carteirinhaf.png');
+    
+    /* Fixa a imagem na tela */
+    background-attachment: fixed;
+    
+    /* Alinha horizontalmente à DIREITA e verticalmente ao CENTRO */
+    background-position: right center;
+    
+    /* Impede a repetição */
+    background-repeat: no-repeat;
+    
+    /* Opções de dimensionamento (leia abaixo) */
+    background-size: contain; 
+}
+
+/* --- CARROSSEL HORIZONTAL (PASSAR PARA O LADO) --- */
+#carrossel {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 150px); /* Ocupa o espaço central entre header e footer */
+}
+
+.carrosel-img {
+  display: flex;
+  overflow-x: auto; /* Habilita o scroll horizontal */
+  scroll-snap-type: x mandatory; /* Faz a imagem "travar" no meio ao passar */
+  -webkit-overflow-scrolling: touch ;
+  width: 100%;
+  gap: 0;
+}
+
+.carousel-img {
+  flex: 0 0 100%; /* Cada imagem ocupa 100% da largura da tela */
+  scroll-snap-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.carousel-img img {
+  max-width: 90%; /* Ajuste para a carteirinha não colar nas bordas */
+  height: auto;
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.3); /* Sombra para destacar do fundo */
+  border-radius: 15px;
+}
+
+/* Esconder a barra de rolagem do carrossel para ficar limpo */
+.carrosel-img::-webkit-scrollbar {
+  display: none;
+}
+
+.rodape {
+    background-color: #78B7E5;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 40px;
+}
+
+.icones-sociais img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+}
+
+.icones-sociais img:hover {
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+/*mobile*/
+    @media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+    }
